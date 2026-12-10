@@ -553,7 +553,6 @@
   "settings.installerOpened": "مثبّت Concat {0} مفتوح. سيُغلق Concat الآن ليتمكن من الإنهاء.",
   "settings.language": "اللغة",
   "settings.light": "فاتح",
-  "settings.lime": "ليموني",
   "settings.lineAcrossLanesMarks": "الخط الممتد عبر المسارات الذي يحدّد الوقت الحالي. اختر له أي لون، أو النقطة الأولى للعودة إلى لون السمة.",
   "settings.listeningOnConnected": "يستمع على {0} · {1} متصل",
   "settings.logDebug": "تصحيح الأخطاء",

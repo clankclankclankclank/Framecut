@@ -553,7 +553,6 @@
   "settings.installerOpened": "Das Installationsprogramm für Concat {0} ist geöffnet. Concat wird jetzt geschlossen, damit es fertig werden kann.",
   "settings.language": "Sprache",
   "settings.light": "Hell",
-  "settings.lime": "Limette",
   "settings.lineAcrossLanesMarks": "Die Linie quer über die Spuren, die die aktuelle Zeit markiert. Wähle eine beliebige Farbe dafür, oder den ersten Punkt, um zur Farbe des Designs zurückzukehren.",
   "settings.listeningOnConnected": "Lauscht auf {0} · {1} verbunden",
   "settings.logDebug": "Debug",
