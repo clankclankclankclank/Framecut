@@ -553,7 +553,6 @@
   "settings.installerOpened": "Instalator Concat {0} jest otwarty. Concat zamyka się teraz, aby instalator mógł dokończyć.",
   "settings.language": "Język",
   "settings.light": "Jasny",
-  "settings.lime": "Limonka",
   "settings.lineAcrossLanesMarks": "Linia w poprzek ścieżek, która oznacza bieżący czas. Wybierz dla niej dowolny kolor albo pierwszą kropkę, aby wrócić do koloru motywu.",
   "settings.listeningOnConnected": "Nasłuchiwanie na {0} · połączone: {1}",
   "settings.logDebug": "Debugowanie",

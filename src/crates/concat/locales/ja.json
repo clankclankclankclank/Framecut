@@ -553,7 +553,6 @@
   "settings.installerOpened": "Concat {0} のインストーラーが開きました。完了できるように Concat を終了します。",
   "settings.language": "言語",
   "settings.light": "ライト",
-  "settings.lime": "ライム",
   "settings.lineAcrossLanesMarks": "トラックを横切って現在の時間を示す線です。好きな色を選ぶか、最初の点でテーマ本来の色に戻します。",
   "settings.listeningOnConnected": "{0} で待ち受け中 · {1} 接続",
   "settings.logDebug": "デバッグ",
