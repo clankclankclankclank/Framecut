@@ -156,6 +156,10 @@ jobs:
           cd bundles
           ls -l
           sha256sum -- * > SHA256SUMS
+          sha256sum --check --strict SHA256SUMS
+
+      - name: Verify release artifact manifest
+        run: python3 source/scripts/verify-release.py bundles
 
       # The notes are the commits since the previous tag; see the script.
       # For a release, the previous tag is the previous release: its own

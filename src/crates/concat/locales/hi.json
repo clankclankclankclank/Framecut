@@ -553,7 +553,6 @@
   "settings.installerOpened": "Concat {0} का इंस्टॉलर खुला है। इंस्टॉलेशन पूरा हो सके, इसलिए Concat अब बंद हो रहा है।",
   "settings.language": "भाषा",
   "settings.light": "लाइट",
-  "settings.lime": "नींबू",
   "settings.lineAcrossLanesMarks": "लेन के आर-पार की वह रेखा जो मौजूदा समय दिखाती है। इसके लिए कोई भी रंग चुनें, या थीम के अपने रंग पर लौटने के लिए पहला बिंदु।",
   "settings.listeningOnConnected": "{0} पर सुन रहा है · {1} जुड़े",
   "settings.logDebug": "डीबग",

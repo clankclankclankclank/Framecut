@@ -553,7 +553,6 @@
   "settings.installerOpened": "Instalacijski program za Concat {0} je otvoren. Concat se sada zatvara kako bi mogao završiti.",
   "settings.language": "Jezik",
   "settings.light": "Svijetlo",
-  "settings.lime": "Limeta",
   "settings.lineAcrossLanesMarks": "Crta preko traka koja označava trenutno vrijeme. Odaberite bilo koju boju za nju, ili prvu točku za povratak na boju teme.",
   "settings.listeningOnConnected": "Sluša na {0} · {1} povezano",
   "settings.logDebug": "Otklanjanje grešaka",
