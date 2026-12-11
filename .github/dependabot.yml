@@ -30,6 +30,10 @@ updates:
       interval: weekly
     open-pull-requests-limit: 5
     groups:
+      # wgpu changes its API between releases, so it gets its own pull
+      # request instead of breaking the weekly group.
+      gpu:
+        patterns: ["wgpu*", "naga*"]
       cargo:
         patterns: ["*"]
     commit-message:
