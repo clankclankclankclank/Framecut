@@ -2,19 +2,17 @@
 
 ## Supported Versions
 
-Concat is pre-1.0. Fixes go into the current minor release only; older
-releases are not patched.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 0.2.x   | :white_check_mark: |
-| < 0.2   | :x:                |
+Framecut is pre-1.0. Fixes go into `main` and the next release only.
 
 ## Reporting a Vulnerability
 
 Please do not open a public issue for a security problem.
 
 Report it privately through GitHub's advisory form:
+https://github.com/clankclankclankclank/Framecut/security/advisories/new
+
+A vulnerability in code inherited from upstream Concat may also affect
+Concat itself: report it there as well, through
 https://github.com/jub0t/Concat/security/advisories/new
 
 Include the version (Settings › About), the platform, and steps to
@@ -31,7 +29,7 @@ What to expect:
 
 ## What counts
 
-Concat runs entirely on your machine. Reports we care about most:
+Framecut runs entirely on your machine. Reports we care about most:
 
 - A project file, media file, template or effect package that causes
   code execution, writes outside the project folder, or reads files it
