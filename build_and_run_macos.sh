@@ -117,8 +117,8 @@ fi
     fail "No Concat source tree at $workspace. Put a source zip in $downloads or use --workspace."
 workspace=$(cd -- "$workspace" && pwd -P)
 export PATH="$HOME/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-if command -v brew >/dev/null; then
-    rustup_bin="$(brew --prefix rustup)/bin"
+if command -v brew >/dev/null && rustup_prefix=$(brew --prefix rustup 2>/dev/null); then
+    rustup_bin="$rustup_prefix/bin"
     [[ ! -x "$rustup_bin/rustup" ]] || export PATH="$rustup_bin:$PATH"
 fi
 
