@@ -109,6 +109,8 @@ try:
 except (OSError, ValueError, zipfile.BadZipFile, RuntimeError) as error:
     sys.exit(f"Could not extract {archive.name}: {error}")
 PYTHON
+        rm -rf -- "$stage"
+        trap - EXIT
         printf 'Extracted %s to %s\n' "$archive" "$workspace"
     fi
 fi
