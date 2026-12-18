@@ -553,7 +553,6 @@
   "settings.installerOpened": "Інсталятор Concat {0} відкрито. Concat зараз закриється, щоб він міг завершити роботу.",
   "settings.language": "Мова",
   "settings.light": "Світла",
-  "settings.lime": "Лайм",
   "settings.lineAcrossLanesMarks": "Лінія через доріжки, що позначає поточний час. Виберіть для неї будь-який колір або першу точку, щоб повернути колір теми.",
   "settings.listeningOnConnected": "Прослуховування {0} · підключено: {1}",
   "settings.logDebug": "Налагодження",

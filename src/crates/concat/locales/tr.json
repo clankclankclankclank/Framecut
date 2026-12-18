@@ -553,7 +553,6 @@
   "settings.installerOpened": "Concat {0} yükleyicisi açıldı. Yüklemenin bitebilmesi için Concat şimdi kapanıyor.",
   "settings.language": "Dil",
   "settings.light": "Açık",
-  "settings.lime": "Limon yeşili",
   "settings.lineAcrossLanesMarks": "Parçaları boydan boya geçen ve geçerli zamanı gösteren çizgi. Ona istediğiniz rengi seçin ya da temanın kendi rengine dönmek için ilk noktayı.",
   "settings.listeningOnConnected": "{0} dinleniyor · {1} bağlı",
   "settings.logDebug": "Hata ayıklama",

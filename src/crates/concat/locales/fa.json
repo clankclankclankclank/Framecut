@@ -553,7 +553,6 @@
   "settings.installerOpened": "نصب‌کنندهٔ Concat {0} باز است. Concat اکنون بسته می‌شود تا نصب تمام شود.",
   "settings.language": "زبان",
   "settings.light": "روشن",
-  "settings.lime": "لیمویی",
   "settings.lineAcrossLanesMarks": "خطی که از روی ترک‌ها می‌گذرد و زمان فعلی را نشان می‌دهد. هر رنگی را برای آن انتخاب کنید، یا نقطهٔ اول را برای بازگشت به رنگ خود تم.",
   "settings.listeningOnConnected": "در حال Listening روی {0} · {1} متصل",
   "settings.logDebug": "اشکال‌زدایی",

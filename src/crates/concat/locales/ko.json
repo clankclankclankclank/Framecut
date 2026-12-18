@@ -553,7 +553,6 @@
   "settings.installerOpened": "Concat {0} 설치 프로그램이 열렸습니다. 설치를 마칠 수 있도록 Concat을 종료합니다.",
   "settings.language": "언어",
   "settings.light": "라이트",
-  "settings.lime": "라임",
   "settings.lineAcrossLanesMarks": "트랙을 가로질러 현재 시간을 표시하는 선입니다. 원하는 색을 고르거나, 첫 번째 점을 눌러 테마 본래의 색으로 돌아갑니다.",
   "settings.listeningOnConnected": "{0}에서 수신 중 · {1}개 연결됨",
   "settings.logDebug": "디버그",

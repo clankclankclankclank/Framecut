@@ -553,7 +553,6 @@
   "settings.installerOpened": "A Concat {0} telepítője meg van nyitva. A Concat most bezáródik, hogy a telepítés befejeződhessen.",
   "settings.language": "Nyelv",
   "settings.light": "Világos",
-  "settings.lime": "Lime",
   "settings.lineAcrossLanesMarks": "A sávokon átfutó vonal, amely az aktuális időt jelöli. Válassz neki bármilyen színt, vagy az első pöttyöt, hogy visszatérj a téma saját színéhez.",
   "settings.listeningOnConnected": "Figyelés itt: {0} · {1} csatlakozva",
   "settings.logDebug": "Hibakeresés",

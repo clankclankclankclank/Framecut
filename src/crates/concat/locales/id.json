@@ -553,7 +553,6 @@
   "settings.installerOpened": "Penginstal Concat {0} sudah terbuka. Concat ditutup sekarang agar penginstalan bisa selesai.",
   "settings.language": "Bahasa",
   "settings.light": "Terang",
-  "settings.lime": "Limau",
   "settings.lineAcrossLanesMarks": "Garis melintang di lajur yang menandai waktu saat ini. Pilih warna apa pun untuknya, atau titik pertama untuk kembali ke warna bawaan tema.",
   "settings.listeningOnConnected": "Mendengarkan di {0} · {1} terhubung",
   "settings.logDebug": "Debug",

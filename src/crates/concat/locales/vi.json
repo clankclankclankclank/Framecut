@@ -553,7 +553,6 @@
   "settings.installerOpened": "Trình cài đặt Concat {0} đang mở. Concat đóng lại ngay để nó hoàn tất.",
   "settings.language": "Ngôn ngữ",
   "settings.light": "Sáng",
-  "settings.lime": "Chanh",
   "settings.lineAcrossLanesMarks": "Đường kẻ ngang qua các làn đánh dấu thời gian hiện tại. Chọn màu bất kỳ cho nó, hoặc chấm đầu tiên để quay lại màu riêng của giao diện.",
   "settings.listeningOnConnected": "Đang lắng nghe tại {0} · {1} đang kết nối",
   "settings.logDebug": "Gỡ lỗi",

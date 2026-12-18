@@ -553,7 +553,6 @@
   "settings.installerOpened": "Het installatieprogramma voor Concat {0} is geopend. Concat sluit nu zodat het kan afronden.",
   "settings.language": "Taal",
   "settings.light": "Licht",
-  "settings.lime": "Limoen",
   "settings.lineAcrossLanesMarks": "De lijn over de sporen die de huidige tijd markeert. Kies er een kleur voor, of de eerste stip om terug te gaan naar die van het thema.",
   "settings.listeningOnConnected": "Luistert op {0} · {1} verbonden",
   "settings.logDebug": "Foutopsporing",
